@@ -36,4 +36,4 @@ Gestión de proveedores y técnicos
 
 Dashboard con métricas clave
 
-Sistema autónomo para gestión integral de recursos de laboratorio
+Sistema autónomo para gestión integral de recursos de laboratorio# lab-equipment-system
